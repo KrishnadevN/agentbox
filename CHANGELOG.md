@@ -5,21 +5,17 @@ before 1.0, minor versions may change the configuration format.
 
 ## Unreleased
 
-- Documentation site at <https://krishnadevn.github.io/agentbox/>, built from `docs/`
-  with Zensical and published by GitHub Actions. New pages: why agentbox, inside the
-  containers (shells, what each container has, adding tools), FAQ, and a configuration
-  reference with every option.
-- The README is now a short overview with a quick start; everything else moved to the
-  documentation site.
+## 0.2.0 — 2026-12-10
 
-## 0.2.0-beta.1 — 2026-11-26
+Upgrading from 0.2.0-beta.1: `git -C ~/.agentbox fetch --tags && git -C ~/.agentbox
+checkout v0.2.0`. Nothing else changes.
 
 Upgrading from 0.1:
 
 1. Stop all pods **before** updating: `agentbox down-all`. (If you already updated, stop
    each old pod with `agentbox-down <project>`: the new `agentbox <project> down` looks
    the project up first, and agentbox refuses to enter pods started by 0.1.)
-2. Update: `git -C ~/.agentbox fetch --tags && git -C ~/.agentbox checkout v0.2.0-beta.1`.
+2. Update: `git -C ~/.agentbox fetch --tags && git -C ~/.agentbox checkout v0.2.0`.
 3. Rebuild the images with `agentbox-build` (new packages, and the mount point for
    shared agent defaults).
 4. Before starting any project, check `~/Projects`: symlinked folders and linked
@@ -86,6 +82,12 @@ Changes:
   example with spaces) or is reserved for an agentbox command now get a clear error.
 - Base image: `bubblewrap` and `socat` added, because agent CLIs check for them at
   startup. They stay unused: agentbox itself is the sandbox. Rebuild with `agentbox-build`.
+- Documentation site at <https://krishnadevn.github.io/agentbox/>, built from `docs/`
+  with Zensical and published by GitHub Actions. New pages: why agentbox, inside the
+  containers (shells, what each container has, adding tools), FAQ, and a configuration
+  reference with every option.
+- The README is now a short overview with a quick start; everything else moved to the
+  documentation site.
 
 ## 0.1.1 — 2026-11-25
 

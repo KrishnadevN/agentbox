@@ -9,7 +9,7 @@ Status: `[ ]` open · `[~]` in progress · `[x]` done
 
 ---
 
-## 0.2.0 — Nested projects and composable images (high)
+## 0.2.0 — Nested projects, composable images and documentation (high)
 
 ### [x] 1. Per-project agent config folders (privacy fix)
 
@@ -157,16 +157,9 @@ for either name exists and never stops one; refuses if any target exists. Each m
 rename that never copies or overwrites (no traversal inside agent-writable folders). The
 old slice file is left for item 15. Moving between folders needs no command.
 
-### [~] 8. Release 0.2.0
-
-README (layout, groups, env, include, rename), CHANGELOG, examples; beta tag, test on the
-laptop, then `v0.2.0`.
-
----
-
-## 0.3.0 — Agent workflow (medium)
-
 ### [x] 9. Documentation site and a shorter README
+
+Moved here from 0.3.0: released together with 0.2.0.
 
 - Markdown sources in `docs/`, published to GitHub Pages by a GitHub Actions workflow.
   Choose a static site generator with few dependencies; verify that it is actively
@@ -187,6 +180,15 @@ laptop, then `v0.2.0`.
 
 Acceptance: the site builds in CI on every push and deploys from `main`; README links
 work; no content is lost in the move.
+
+### [x] 8. Release 0.2.0
+
+README (layout, groups, env, include, rename), CHANGELOG, examples; beta tag, test on the
+laptop, then `v0.2.0` (together with item 9, the documentation site).
+
+---
+
+## 0.3.0 — Agent workflow (medium)
 
 ### [ ] 10. Pass arguments to the agent
 

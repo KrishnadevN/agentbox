@@ -64,7 +64,7 @@ tells you what is missing elsewhere.
 1. Get agentbox and prepare your system:
    ```
    git clone https://github.com/KrishnadevN/agentbox ~/.agentbox
-   git -C ~/.agentbox checkout v0.2.0-beta.1       # a release; skip for the latest main
+   git -C ~/.agentbox checkout v0.2.0              # a release; skip for the latest main
    ~/.agentbox/scripts/agentbox-prep.sh --dry-run # shows what it would change
    ~/.agentbox/scripts/agentbox-prep.sh           # asks for sudo where needed
    ```
