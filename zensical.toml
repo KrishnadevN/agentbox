@@ -1,0 +1,89 @@
+# Documentation site: https://krishnadevn.github.io/agentbox/
+# Sources in docs/. Build: zensical build --strict (see docs/developing.md).
+[project]
+site_name = "agentbox"
+site_description = "Run coding agents without permission prompts, without giving them your machine."
+site_url = "https://krishnadevn.github.io/agentbox/"
+repo_url = "https://github.com/KrishnadevN/agentbox"
+repo_name = "KrishnadevN/agentbox"
+docs_dir = "docs"
+extra_css = ["stylesheets/extra.css"]
+nav = [
+  { "Why agentbox" = "index.md" },
+  { "Start" = [
+    "getting-started.md",
+    "daily-workflow.md",
+    "containers.md",
+    "logins.md",
+  ] },
+  { "Guides" = [
+    "projects.md",
+    "instructions.md",
+    "images.md",
+    "configuration.md",
+  ] },
+  { "Under the hood" = [
+    "how-it-works.md",
+    "alternatives.md",
+  ] },
+  { "Help" = [
+    "faq.md",
+    "troubleshooting.md",
+    "maintenance.md",
+  ] },
+  { "Develop" = [
+    "developing.md",
+    "ROADMAP.md",
+  ] },
+]
+
+[project.theme]
+language = "en"
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+# Black and white; follows the system setting, with a toggle.
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "black"
+accent = "black"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "black"
+accent = "black"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "black"
+accent = "white"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.highlight = {}
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true

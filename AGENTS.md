@@ -68,8 +68,10 @@ the user**. A mistake here can weaken the sandbox for every project. Be conserva
 - `scripts/agentbox-check.sh` and `scripts/agentbox-check.sh --runtime crun` on a real
   host when the change affects containers, mounts, network, caps or git handling. Add a
   check for every new security-relevant behaviour.
-- Update `README.md` (user-facing), `CHANGELOG.md` (under the next version) and
-  `examples/` when behaviour or configuration changes.
+- Update the documentation in `docs/` (user-facing; `README.md` only for the overview
+  and quick start), `CHANGELOG.md` (under the next version) and `examples/` when
+  behaviour or configuration changes. When `docs/` changes, build it as CI does:
+  `uv run --no-project --with-requirements requirements-docs.txt zensical build --strict`.
 - One roadmap item per commit. Commit messages: imperative summary line, then what and
   why. Follow the trailer convention the maintainer gives you in your instructions.
 

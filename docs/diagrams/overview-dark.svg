@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-labelledby="t">
+  <title id="t">Your repository, the agents' copy, and the pod with one container per agent plus dev</title>
+  <style>
+    .fg { fill: #eee; } .mu { fill: #aaa; } .ln { stroke: #eee; fill: none; stroke-width: 1.5; }
+    .dash { stroke: #eee; fill: none; stroke-width: 1.5; stroke-dasharray: 6 4; }
+    text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 13px; }
+    .t { font-weight: 600; font-size: 15px; } .m { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 12.5px; }
+    .s { font-size: 11.5px; } .mb { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: 13px; font-weight: 600; }
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" class="fg"/>
+    </marker>
+  </defs>
+
+  <!-- your repository -->
+  <rect x="160" y="16" width="400" height="76" rx="8" class="ln"/>
+  <text x="360" y="40" text-anchor="middle" class="t fg">Your repository</text>
+  <text x="360" y="61" text-anchor="middle" class="m fg">~/Projects/website</text>
+  <text x="360" y="80" text-anchor="middle" class="s mu">your editor, your git, your pushes</text>
+
+  <!-- sync (down) and fetch (up) -->
+  <line x1="320" y1="94" x2="320" y2="176" class="ln" marker-end="url(#a)"/>
+  <text x="308" y="128" text-anchor="end" class="mb fg">agentbox website sync</text>
+  <text x="308" y="146" text-anchor="end" class="s mu">your commits → a read-only "upstream"</text>
+  <line x1="400" y1="176" x2="400" y2="94" class="ln" marker-end="url(#a)"/>
+  <text x="412" y="128" class="mb fg">agentbox website fetch</text>
+  <text x="412" y="146" class="s mu">their commits → agent/* branches</text>
+
+  <!-- agents' copy -->
+  <rect x="160" y="178" width="400" height="76" rx="8" class="ln"/>
+  <text x="360" y="202" text-anchor="middle" class="t fg">The agents' copy</text>
+  <text x="360" y="223" text-anchor="middle" class="m fg">~/.agents-projects/website</text>
+  <text x="360" y="242" text-anchor="middle" class="s mu">untrusted: look at files, but don't run git here</text>
+
+  <!-- mount -->
+  <line x1="360" y1="256" x2="360" y2="304" class="ln" marker-end="url(#a)"/>
+  <text x="372" y="285" class="s mu">mounted at /work in every container</text>
+
+  <!-- pod -->
+  <rect x="16" y="306" width="688" height="176" rx="10" class="dash"/>
+  <text x="36" y="334" class="t fg">Pod <tspan class="m">ab-website</tspan></text>
+  <text x="36" y="354" class="s mu">one network namespace · egress rules: public internet yes; LAN, tailnet, host services and SSH no</text>
+
+  <g>
+    <rect x="36" y="372" width="120" height="92" rx="8" class="ln"/>
+    <text x="96" y="404" text-anchor="middle" class="mb fg">claude</text>
+    <text x="96" y="432" text-anchor="middle" class="s mu">only Claude's</text>
+    <text x="96" y="448" text-anchor="middle" class="s mu">login</text>
+
+    <rect x="168" y="372" width="120" height="92" rx="8" class="ln"/>
+    <text x="228" y="404" text-anchor="middle" class="mb fg">codex</text>
+    <text x="228" y="432" text-anchor="middle" class="s mu">only Codex's</text>
+    <text x="228" y="448" text-anchor="middle" class="s mu">login</text>
+
+    <rect x="300" y="372" width="120" height="92" rx="8" class="ln"/>
+    <text x="360" y="404" text-anchor="middle" class="mb fg">agy</text>
+    <text x="360" y="432" text-anchor="middle" class="s mu">only Antigravity's</text>
+    <text x="360" y="448" text-anchor="middle" class="s mu">login</text>
+
+    <rect x="432" y="372" width="120" height="92" rx="8" class="ln"/>
+    <text x="492" y="404" text-anchor="middle" class="mb fg">copilot</text>
+    <text x="492" y="432" text-anchor="middle" class="s mu">only its Copilot</text>
+    <text x="492" y="448" text-anchor="middle" class="s mu">token</text>
+
+    <rect x="564" y="372" width="120" height="92" rx="8" class="ln"/>
+    <text x="624" y="404" text-anchor="middle" class="mb fg">dev</text>
+    <text x="624" y="432" text-anchor="middle" class="s mu">no logins: servers,</text>
+    <text x="624" y="448" text-anchor="middle" class="s mu">builds, your shell</text>
+  </g>
+</svg>

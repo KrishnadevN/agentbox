@@ -1,0 +1,2 @@
+# Documentation site (CI and local preview only; agentbox itself needs none of this).
+zensical==0.1.6

@@ -1,0 +1,5 @@
+/* Inline code (commands, paths) stays on one line: the theme breaks it, often after
+   a "/". */
+.md-typeset :not(pre) > code {
+  white-space: nowrap;
+}

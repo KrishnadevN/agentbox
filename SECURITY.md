@@ -17,4 +17,5 @@ In scope: anything that lets code inside a sandbox read or change host files out
 mounted folders, reach blocked networks, obtain host credentials, escape the resource
 caps, or run code on the host (for example through files agentbox writes or reads).
 
-Known limits, not vulnerabilities: see "What agentbox does not protect" in the README.
+Known limits, not vulnerabilities: see
+[What agentbox does not protect](https://krishnadevn.github.io/agentbox/how-it-works/#what-agentbox-does-not-protect).

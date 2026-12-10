@@ -541,7 +541,7 @@ if command -v compsize >/dev/null; then ab_info "run 'sudo compsize <venv> $AB_S
 
 ab_section "13. Manual checks (not automated)"
 cat <<EOF
-  - Logins: agentbox <project> claude / codex / agy -> log in once per project (copilot: token file, see README);
+  - Logins: agentbox <project> claude / codex / agy -> log in once per project (copilot: token file, see the Logins page of the docs);
     restart -> still logged in; a second project asks for its own login.
   - Persistence: start an agent inside host tmux, detach (Ctrl-b d), close the terminal, reattach.
   - Never open $AB_AGENTS/* in an IDE with git integration.

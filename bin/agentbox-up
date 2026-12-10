@@ -245,7 +245,7 @@ done
 for ag in "${AGENTS[@]}"; do
   case $ag in
     claude)
-      # Optional shared login (README): a long-lived token, for this container only.
+      # Optional shared login (docs/logins.md): a long-lived token, for this container only.
       tok=(); [[ -f $A/claude.env ]] && tok=(--env-file "$A/claude.env")
       start_ctr claude "$RT" \
               -v "$C/claude.md:/home/agent/.claude/CLAUDE.md:ro" \
@@ -263,10 +263,10 @@ for ag in "${AGENTS[@]}"; do
               -v "$C/agy.md:/home/agent/.gemini/GEMINI.md:ro" \
               -e AGY_CLI_DISABLE_AUTO_UPDATE=true -e GEMINI_FORCE_FILE_STORAGE=true ;;
     copilot)
-      # Token: fine-grained PAT with ONLY "Copilot Requests" (README). It stays
+      # Token: fine-grained PAT with ONLY "Copilot Requests" (docs/logins.md). It stays
       # outside the mounted folder and reaches only this container.
       tok=(); if [[ -f $A/copilot.env ]]; then tok=(--env-file "$A/copilot.env")
-      else ab_warn "copilot: $A/copilot.env missing (see README: Copilot token)"; fi
+      else ab_warn "copilot: $A/copilot.env missing (see https://krishnadevn.github.io/agentbox/logins/#github-copilot)"; fi
       start_ctr copilot "$RT" \
               -v "$C/copilot.md:/home/agent/.copilot/copilot-instructions.md:ro" \
               -e COPILOT_HOME=/home/agent/.copilot -e COPILOT_AUTO_UPDATE=false \

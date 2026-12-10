@@ -166,7 +166,7 @@ laptop, then `v0.2.0`.
 
 ## 0.3.0 — Agent workflow (medium)
 
-### [ ] 9. Documentation site and a shorter README
+### [x] 9. Documentation site and a shorter README
 
 - Markdown sources in `docs/`, published to GitHub Pages by a GitHub Actions workflow.
   Choose a static site generator with few dependencies; verify that it is actively

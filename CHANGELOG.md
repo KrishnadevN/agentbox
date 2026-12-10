@@ -5,6 +5,13 @@ before 1.0, minor versions may change the configuration format.
 
 ## Unreleased
 
+- Documentation site at <https://krishnadevn.github.io/agentbox/>, built from `docs/`
+  with Zensical and published by GitHub Actions. New pages: why agentbox, inside the
+  containers (shells, what each container has, adding tools), FAQ, and a configuration
+  reference with every option.
+- The README is now a short overview with a quick start; everything else moved to the
+  documentation site.
+
 ## 0.2.0-beta.1 — 2026-11-26
 
 Upgrading from 0.1:
@@ -24,7 +31,8 @@ Upgrading from 0.1:
    the agent copy, logins and private files: a start creates a fresh copy under the new
    name, and rename then refuses to overwrite it.
 5. Start your projects as usual and log in again in each, because agent config folders
-   are now per project, or set up the shared Claude token (README, "Logging in").
+   are now per project, or set up the shared Claude token
+   ([Logins](https://krishnadevn.github.io/agentbox/logins/#log-in-once-for-all-projects-optional)).
 6. The old folders `~/.local/share/agentbox/auth/{claude,codex,agy,copilot}/` are no
    longer used; they hold the old conversations of all projects. Delete them when you no
    longer need them (keep `auth/copilot.env`); agentbox never deletes them.

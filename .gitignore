@@ -2,3 +2,6 @@
 /hosts/
 /projects/
 __pycache__/
+# Documentation build output and Zensical's cache
+/site/
+/.cache/
